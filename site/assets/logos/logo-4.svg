@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.725" height="46.597" viewBox="0 0 157.725 46.597">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rettangolo_1" data-name="Rettangolo 1" width="157.725" height="46.597" fill="#59c4c7"/>
+    </clipPath>
+  </defs>
+  <g id="Raggruppa_9" data-name="Raggruppa 9" transform="translate(0 0)">
+    <g id="Raggruppa_2" data-name="Raggruppa 2" transform="translate(0 0)">
+      <g id="Raggruppa_1" data-name="Raggruppa 1" clip-path="url(#clip-path)">
+        <path id="Tracciato_1" data-name="Tracciato 1" d="M23.3,45.309A22.01,22.01,0,1,1,44.89,19.02H46.2A23.3,23.3,0,1,0,23.3,46.6a23.714,23.714,0,0,0,22.59-16.549c.107-.35-.954-1.389-.954-1.389A22.382,22.382,0,0,1,23.3,45.309" transform="translate(0 0)" fill="#59c4c7"/>
+        <path id="Tracciato_2" data-name="Tracciato 2" d="M143.758,60.332c0-2.886-1.72-4.7-4.12-4.7s-4.12,1.817-4.12,4.7c0,2.856,1.718,4.706,4.12,4.706s4.12-1.849,4.12-4.706m-12.2,0a8.078,8.078,0,1,1,16.154,0,8.077,8.077,0,1,1-16.154,0" transform="translate(-83.502 -33.104)" fill="#59c4c7"/>
+      </g>
+    </g>
+    <rect id="Rettangolo_2" data-name="Rettangolo 2" width="3.893" height="22.709" transform="translate(66.434 12.273)" fill="#59c4c7"/>
+    <g id="Raggruppa_4" data-name="Raggruppa 4" transform="translate(0 0)">
+      <g id="Raggruppa_3" data-name="Raggruppa 3" clip-path="url(#clip-path)">
+        <path id="Tracciato_3" data-name="Tracciato 3" d="M214.138,53.228V68.766H210.6l-.194-1.979h-.1a5.784,5.784,0,0,1-4.833,2.368c-3.116,0-5.289-2.174-5.289-6.2V53.228h3.893V61.76c0,2.822,1,3.859,2.789,3.859,2.011,0,3.375-1.329,3.375-4.021v-8.37Z" transform="translate(-127.06 -33.784)" fill="#59c4c7"/>
+        <path id="Tracciato_4" data-name="Tracciato 4" d="M255.415,59.079v3.277a8.479,8.479,0,0,1-2.3.259c-3.893,0-5.742-1.752-5.742-6V50.094h-2.595v-3.4h2.595V42.925h3.893v3.764h4.056v3.4h-4.056v6.294c0,2.174.716,2.824,2.759,2.824a6.4,6.4,0,0,0,1.394-.132" transform="translate(-155.36 -27.245)" fill="#59c4c7"/>
+        <path id="Tracciato_5" data-name="Tracciato 5" d="M312.977,60.332c0-2.886-1.72-4.7-4.12-4.7s-4.12,1.817-4.12,4.7c0,2.856,1.718,4.706,4.12,4.706s4.12-1.849,4.12-4.706m-12.2,0a8.078,8.078,0,1,1,16.154,0,8.077,8.077,0,1,1-16.154,0" transform="translate(-190.906 -33.104)" fill="#59c4c7"/>
+        <path id="Tracciato_6" data-name="Tracciato 6" d="M365.511,58.354v9.733h-3.893v-8.5c0-2.822-1.039-3.861-2.886-3.861-2.109,0-3.44,1.3-3.44,3.99v8.37H351.4V52.549h3.537l.162,1.977h.13a5.741,5.741,0,0,1,4.9-2.368c3.245,0,5.386,2.206,5.386,6.2" transform="translate(-223.034 -33.104)" fill="#59c4c7"/>
+        <path id="Tracciato_7" data-name="Tracciato 7" d="M396.43,63.221h3.761c.129,1.394,1.2,2.206,2.856,2.206,1.59,0,2.53-.747,2.53-1.784,0-.812-.616-1.4-2.5-1.752l-1.914-.389c-3.148-.583-4.639-2.044-4.639-4.379,0-2.857,2.335-4.965,6.358-4.965,3.7,0,5.97,1.752,6.2,4.868h-3.764c-.13-1.1-1.039-1.817-2.627-1.817-1.558,0-2.435.681-2.435,1.655,0,.745.488,1.231,2.532,1.62l1.914.358c3.243.616,4.639,2.109,4.639,4.477,0,2.984-2.368,5.157-6.423,5.157-3.893,0-6.358-2.043-6.488-5.254" transform="translate(-251.616 -33.104)" fill="#59c4c7"/>
+      </g>
+    </g>
+    <rect id="Rettangolo_4" data-name="Rettangolo 4" width="3.893" height="15.538" transform="translate(103.208 19.444)" fill="#59c4c7"/>
+    <g id="Raggruppa_6" data-name="Raggruppa 6" transform="translate(0 0)">
+      <g id="Raggruppa_5" data-name="Raggruppa 5" clip-path="url(#clip-path)">
+        <path id="Tracciato_8" data-name="Tracciato 8" d="M81.05,39.378c0-3.99,3.243-6.845,8.111-6.845,4.833,0,7.978,2.725,8.175,7.136h-4.12c-.294-2.335-1.785-3.47-4.153-3.47-2.435,0-3.925,1-3.925,2.789,0,1.493.975,2.465,4.055,3.116l2.238.486c4.185.875,6.2,2.984,6.2,6.164,0,3.99-3.243,6.845-8.111,6.845-4.833,0-7.978-2.725-8.175-7.136h4.12c.294,2.336,1.784,3.47,4.152,3.47,2.435,0,3.893-1.231,3.893-3.016,0-1.46-.94-2.271-4.088-2.953l-2.206-.486c-4.38-.94-6.164-2.951-6.164-6.1" transform="translate(-51.443 -20.649)" fill="#59c4c7"/>
+      </g>
+    </g>
+    <rect id="Rettangolo_6" data-name="Rettangolo 6" width="3.893" height="15.538" transform="translate(22.678 19.444)" fill="#59c4c7"/>
+    <g id="Raggruppa_8" data-name="Raggruppa 8" transform="translate(0 0)">
+      <g id="Raggruppa_7" data-name="Raggruppa 7" clip-path="url(#clip-path)">
+        <path id="Tracciato_9" data-name="Tracciato 9" d="M61.113,37.509a2.371,2.371,0,1,1,2.376,2.384,2.276,2.276,0,0,1-2.376-2.384" transform="translate(-38.789 -22.294)" fill="#59c4c7"/>
+        <path id="Tracciato_10" data-name="Tracciato 10" d="M281.358,37.509a2.371,2.371,0,1,1,2.376,2.384,2.276,2.276,0,0,1-2.376-2.384" transform="translate(-178.579 -22.294)" fill="#59c4c7"/>
+      </g>
+    </g>
+  </g>
+</svg>
