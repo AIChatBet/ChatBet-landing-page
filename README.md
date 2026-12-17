@@ -1,33 +1,26 @@
-# ChatBet
+# ChatBet landing page (chatbet.gg)
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.2.
+Static site. There is no build step: Amplify Hosting publishes the `site/` folder as it is (see `amplify.yml`).
 
-## Run with Docker
+## Structure
 
-Run `./run_docker.sh` to build and start the container using Docker Compose. The app will be available at `http://localhost:4200/`.
+- `site/` — what gets published: `index.html` and `assets/` (videos, posters, platform logos).
+- `apps-script/waitlist-apps-script.gs` — Google Apps Script behind the "Join the waitlist" form. It is not published; it is deployed from the "ChatBet – Believers waitlist" Google Sheet and its web app URL goes in the `WAITLIST_ENDPOINT` constant near the end of `site/index.html`.
+- `amplify.yml` — Amplify build settings (overrides the ones in the console).
 
-You can also run `docker compose up --build` directly if you prefer.
+## Run locally
 
-## Development server
+```bash
+python -m http.server 8080 --directory site
+```
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Then open `http://localhost:8080/`.
 
-## Code scaffolding
+## Deploy
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Merging to `master` publishes the site through Amplify. After a deploy, purge the Cloudflare cache.
 
-## Build
+## Notes
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- Do not change the page copy without approval: it is adjusted to Meta's policies.
+- Platform logos live in `site/assets/logos/logo-1 … logo-6` (1 Digitain, 2 BETBY, 3 Kambi, 4 iSolutions, 5 Plannatech, 6 Offside Gaming). To change one, overwrite the file with the same name.
