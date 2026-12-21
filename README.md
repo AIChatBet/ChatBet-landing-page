@@ -4,7 +4,7 @@ Static site. There is no build step: Amplify Hosting publishes the `site/` folde
 
 ## Structure
 
-- `site/` — what gets published: `index.html` and `assets/` (videos, posters, platform logos).
+- `site/` — what gets published: `index.html` (EN/ES/PT, switched with `?lang=` and remembered in `localStorage`), `favicon.ico`, `robots.txt`, `sitemap.xml` and `assets/` (videos, posters, platform logos, favicons, Open Graph image).
 - `apps-script/waitlist-apps-script.gs` — Google Apps Script behind the "Join the waitlist" form. It is not published; it is deployed from the "ChatBet – Believers waitlist" Google Sheet and its web app URL goes in the `WAITLIST_ENDPOINT` constant near the end of `site/index.html`.
 - `amplify.yml` — Amplify build settings (overrides the ones in the console).
 
